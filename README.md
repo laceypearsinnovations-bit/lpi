@@ -15,7 +15,7 @@ npm run dev
 
 - Edit the English and Spanish copy, site name, and page metadata in [the translation files](ui/src/assets/locales). Update the site name in [the static 404 page](ui/public/404.html) as well.
 - Update page layouts in [ui/src/pages](ui/src/pages), shared navigation in [SiteLayout.tsx](ui/src/components/layout/SiteLayout.tsx), and theme defaults in [AppTheme.tsx](ui/src/components/AppTheme.tsx).
-- Project inquiries go to `info@LPIwebsolutions.com` by default. To override the public inbox, set `VITE_CONTACT_EMAIL` in the local or deployment build environment. See [ui/.env.example](ui/.env.example).
+- Project inquiries currently go to `laceypearsinnovations@gmail.com`. To change the public inbox, set `VITE_CONTACT_EMAIL` in the local or deployment build environment. See [ui/.env.example](ui/.env.example).
 
 ## Build and preview
 

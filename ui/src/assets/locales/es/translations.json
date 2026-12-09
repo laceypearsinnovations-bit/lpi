@@ -18,8 +18,7 @@
 		"accent": "Los resolvemos.",
 		"description": "Consigue un sitio que atraiga consultas, una tienda lista para vender o una herramienta que te ahorre tareas repetitivas. Nos ocupamos de los detalles técnicos.",
 		"cta": "Explorar servicios",
-		"imageCaption": "Concepto de sitio web adaptable",
-		"imageAlt": "Diseño conceptual de un sitio de arquitectura en una computadora portátil y un teléfono"
+		"imageAlt": "Una computadora portátil y un teléfono muestran el mismo sitio web con el título «Your Business Here»"
 	},
 	"service": {
 		"title": "Servicios y precios web | LPI Web Solutions",
@@ -143,17 +142,17 @@
 		]
 	},
 	"about": {
-		"eyebrow": "Conoce a tu desarrollador",
-		"heading": "Hola, soy Avery Pears.",
-		"description": "Soy el desarrollador independiente detrás de LPI Web Solutions. Creo sitios y herramientas a medida para que tus clientes puedan encontrarte y comprarte, y para que tu equipo dedique menos tiempo a tareas manuales.",
-		"experience": "He desarrollado aplicaciones que apoyan las operaciones de la OTAN y de la Fuerza Espacial de Estados Unidos. Aplico esa experiencia al planificar, crear, probar y lanzar software para empresas en crecimiento."
+		"eyebrow": "Quiénes somos",
+		"heading": "Sobre",
+		"description": "Somos dos desarrolladores con trayectoria en el mundo empresarial y experiencia creando software para uso civil y militar.",
+		"experience": "Ayudamos a empresas emergentes a tener presencia en internet y crecer. Desde crear tu sitio hasta gestionar el alojamiento y automatizar tareas rutinarias, nos encargamos de la parte técnica para que puedas dedicarte a tus clientes y a lo que mejor sabes hacer."
 	},
 	"contact": {
 		"title": "Inicia un proyecto web | LPI Web Solutions",
-		"metaDescription": "Cuéntale a Avery de LPI Web Solutions qué necesitas para tu sitio empresarial, tienda en línea o aplicación web a medida.",
+		"metaDescription": "Cuéntale a LPI Web Solutions qué necesitas para tu sitio empresarial, tienda en línea o aplicación web a medida.",
 		"heading": "¿En qué podemos ayudarte?",
-		"description": "Cuéntame un poco sobre tu negocio y lo que quieres crear o mejorar. Si ya tienes un sitio web, envíame el enlace para que pueda revisarlo.",
-		"emailCta": "Escribir a Avery",
+		"description": "Cuéntanos un poco sobre tu negocio y lo que quieres crear o mejorar. Si ya tienes un sitio web, envíanos el enlace para que podamos revisarlo.",
+		"emailCta": "Escríbenos",
 		"emailSubject": "Consulta sobre un proyecto",
 		"briefHeading": "Qué puedes incluir",
 		"brief": [

@@ -18,8 +18,7 @@
 		"accent": "We fix those.",
 		"description": "Get a website that brings in inquiries, a store that’s ready to sell, or a custom tool that takes repetitive work off your plate. We’ll handle the technical details.",
 		"cta": "Explore services",
-		"imageCaption": "Responsive website concept",
-		"imageAlt": "Concept website for an architecture studio displayed on a laptop and phone"
+		"imageAlt": "Laptop and phone showing the same website with the heading “Your Business Here”"
 	},
 	"service": {
 		"title": "Services & Website Pricing | LPI Web Solutions",
@@ -143,17 +142,17 @@
 		]
 	},
 	"about": {
-		"eyebrow": "Meet your developer",
-		"heading": "Hi, I’m Avery Pears.",
-		"description": "I’m the independent developer behind LPI Web Solutions. I build business websites and custom tools that help people find you, buy from you, and spend less time on manual work.",
-		"experience": "My background includes developing applications that support NATO and U.S. Space Force operations. I bring that experience to planning, building, testing, and launching software for growing businesses."
+		"eyebrow": "Who we are",
+		"heading": "About",
+		"description": "We’re two developers with backgrounds in business and experience building software for civilian and military use.",
+		"experience": "We help emerging businesses get online and grow. From building your website to managing hosting and automating routine tasks, we handle the technical work so you can focus on your customers and the work you do best."
 	},
 	"contact": {
 		"title": "Start a Web Project | LPI Web Solutions",
-		"metaDescription": "Tell Avery at LPI Web Solutions what you need for your business website, online store, or custom web application.",
+		"metaDescription": "Tell LPI Web Solutions what you need for your business website, online store, or custom web application.",
 		"heading": "What can we help you fix?",
-		"description": "Tell me a little about your business and what you’d like to build or improve. If you have a website now, send the link so I can take a look.",
-		"emailCta": "Email Avery",
+		"description": "Tell us a little about your business and what you’d like to build or improve. If you have a website now, send the link so we can take a look.",
+		"emailCta": "Email us",
 		"emailSubject": "New project inquiry",
 		"briefHeading": "What to include",
 		"brief": [

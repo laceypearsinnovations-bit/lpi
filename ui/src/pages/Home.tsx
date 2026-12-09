@@ -30,9 +30,10 @@ export default function Home(): React.JSX.Element {
 							</Link>
 						</div>
 					</div>
-					<figure className="hero-visual">
+					<div className="hero-art">
 						<img
 							alt={t("home.imageAlt")}
+							className="hero-visual"
 							fetchPriority="high"
 							height={800}
 							sizes="(min-width: 82rem) 600px, (min-width: 46rem) 45vw, 92vw"
@@ -40,8 +41,7 @@ export default function Home(): React.JSX.Element {
 							srcSet="/images/responsive-website-concept-small.webp 600w, /images/responsive-website-concept.webp 1200w"
 							width={1200}
 						/>
-						<figcaption>{t("home.imageCaption")}</figcaption>
-					</figure>
+					</div>
 				</div>
 			</section>
 			<Capabilities />
@@ -50,7 +50,16 @@ export default function Home(): React.JSX.Element {
 				<div className="site-width about-grid">
 					<div>
 						<p className="eyebrow">{t("about.eyebrow")}</p>
-						<h2 id="about-title">{t("about.heading")}</h2>
+						<h2 className="about-title" id="about-title">
+							{t("about.heading")}{" "}
+							<img
+								alt={t("siteName")}
+								height={167}
+								loading="lazy"
+								src="/images/lpi-wordmark.webp"
+								width={288}
+							/>
+						</h2>
 					</div>
 					<div>
 						<p>{t("about.description")}</p>

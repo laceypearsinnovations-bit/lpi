@@ -2,7 +2,8 @@ import { useTranslation } from "react-i18next";
 import { PageMetadata } from "../components/PageMetadata";
 
 const contactEmail =
-	import.meta.env.VITE_CONTACT_EMAIL?.trim() || "info@LPIwebsolutions.com";
+	import.meta.env.VITE_CONTACT_EMAIL?.trim() ||
+	"laceypearsinnovations@gmail.com";
 
 export default function Contact(): React.JSX.Element {
 	const { t } = useTranslation();
