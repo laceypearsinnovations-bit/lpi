@@ -20,6 +20,7 @@
     "@fontsource/barlow-condensed": "^5.3.1",
     "@mui/material": "^9.6.0",
     "@react-router/node": "^7.18.7",
+    "graphify": "^1.0.0",
     "i18next": "^26.3.1",
     "i18next-browser-languagedetector": "^8.2.1",
     "isbot": "^5",

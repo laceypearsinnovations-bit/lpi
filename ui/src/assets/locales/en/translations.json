@@ -67,7 +67,7 @@
 		"plans": [
 			{
 				"title": "Essential Website",
-				"price": "$1,500",
+				"price": "$1,495",
 				"description": "A professional site that makes your services easy to find and your business easy to contact.",
 				"features": [
 					"Up to 5 pages",
@@ -82,7 +82,7 @@
 			},
 			{
 				"title": "Business & Online Store",
-				"price": "$3,500",
+				"price": "$3,495",
 				"description": "Everything in Essential, plus the tools to showcase products and start selling online.",
 				"features": [
 					"Up to 10 standard content pages",
@@ -116,12 +116,12 @@
 		"care": [
 			{
 				"title": "Essential Care",
-				"price": "$75",
+				"price": "$79",
 				"description": "Routine platform updates where applicable, backup checks, and up to 30 minutes of minor content changes per month."
 			},
 			{
 				"title": "Business Care",
-				"price": "$150",
+				"price": "$149",
 				"description": "Everything in Essential Care plus routine store checks and up to one hour of minor content or product changes per month."
 			}
 		],
