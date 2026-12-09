@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "lpi",
+  // Supported by the local runtime bundled with the pinned Wrangler version.
+  "compatibility_date": "2026-11-26",
+  "assets": {
+    "directory": "./ui/dist/client",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

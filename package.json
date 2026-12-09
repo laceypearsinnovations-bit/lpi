@@ -1,0 +1,17 @@
+{
+  "name": "lpi-web-solutions",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ui run dev",
+    "build": "npm --prefix ui run build",
+    "lint": "npm --prefix ui run lint",
+    "typecheck": "npm --prefix ui run typecheck",
+    "preview": "npm --prefix ui run preview",
+    "preview:cloudflare": "wrangler dev",
+    "deploy:check": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.166.0"
+  }
+}

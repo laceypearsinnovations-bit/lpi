@@ -4,11 +4,11 @@ The bilingual LPI Web Solutions website uses React, TypeScript, and three preren
 
 ## Start locally
 
-Run the commands from [ui/](ui/) with Node.js 24 LTS (`nvm use` if you use nvm).
+Run the commands from the repository root with Node.js 24 LTS.
 
 ```sh
-cd ui
 npm ci
+npm ci --prefix ui
 npm run dev
 ```
 
@@ -23,7 +23,21 @@ npm run dev
 ```sh
 npm run lint
 npm run build
-npm run preview
+npm run deploy:check
+npm run preview:cloudflare
 ```
 
-The production build lives in `ui/dist/client`. See the [prerendering and SEO guide](docs/static-prerendering-seo.md) for public routes, indexing, and caching.
+The production build lives in `ui/dist/client`. Use `npm run preview` for Vite's static preview or `npm run preview:cloudflare` to test Cloudflare routing and headers locally. The deployment check is a dry run.
+
+## Cloudflare Workers Builds
+
+In **Workers & Pages → your Worker → Settings → Build**, verify the existing GitHub connection and branch mapping. Keep `main` for production, `dev` for development preview, and `staging` for preproduction preview. Match the connected Worker name to `name` in [wrangler.jsonc](wrangler.jsonc). The repository config uses `lpi-web-solutions`.
+
+| Setting | Value |
+| --- | --- |
+| Root directory | Repository root (`/`) |
+| Build command | `npm ci --prefix ui && npm run build` |
+| Production deploy command | `npm run deploy` |
+| Preview command for Worker Previews | `npx wrangler preview` |
+
+Workers Builds installs the root dependencies before the build command installs the UI dependencies. If the Worker uses legacy previews, keep its existing preview command. Set any `VITE_CONTACT_EMAIL` override under **Build variables and secrets** so Vite can read it at build time. See the [Cloudflare build settings](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [prerendering and SEO guide](docs/static-prerendering-seo.md).
