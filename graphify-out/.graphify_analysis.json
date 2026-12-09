@@ -1,0 +1,393 @@
+{
+  "communities": {
+    "0": [
+      "ui_tsconfig",
+      "ui_tsconfig_compileroptions",
+      "ui_tsconfig_compileroptions_allowimportingtsextensions",
+      "ui_tsconfig_compileroptions_esmoduleinterop",
+      "ui_tsconfig_compileroptions_isolatedmodules",
+      "ui_tsconfig_compileroptions_jsx",
+      "ui_tsconfig_compileroptions_lib",
+      "ui_tsconfig_compileroptions_module",
+      "ui_tsconfig_compileroptions_moduleresolution",
+      "ui_tsconfig_compileroptions_noemit",
+      "ui_tsconfig_compileroptions_nofallthroughcasesinswitch",
+      "ui_tsconfig_compileroptions_noimplicitoverride",
+      "ui_tsconfig_compileroptions_noimplicitreturns",
+      "ui_tsconfig_compileroptions_nopropertyaccessfromindexsignature",
+      "ui_tsconfig_compileroptions_nouncheckedindexedaccess",
+      "ui_tsconfig_compileroptions_nounusedlocals",
+      "ui_tsconfig_compileroptions_nounusedparameters",
+      "ui_tsconfig_compileroptions_resolvejsonmodule",
+      "ui_tsconfig_compileroptions_rootdirs",
+      "ui_tsconfig_compileroptions_skiplibcheck",
+      "ui_tsconfig_compileroptions_strict",
+      "ui_tsconfig_compileroptions_target",
+      "ui_tsconfig_compileroptions_usedefineforclassfields",
+      "ui_tsconfig_include"
+    ],
+    "1": [
+      "ref_emotion_react",
+      "ref_emotion_styled",
+      "ref_fontsource_barlow_condensed",
+      "ref_graphify",
+      "ref_isbot",
+      "ref_react_dom",
+      "ref_react_router_node",
+      "ui_package_dependencies",
+      "ui_package_dependencies_emotion_react",
+      "ui_package_dependencies_emotion_styled",
+      "ui_package_dependencies_fontsource_barlow_condensed",
+      "ui_package_dependencies_graphify",
+      "ui_package_dependencies_isbot",
+      "ui_package_dependencies_mui_material",
+      "ui_package_dependencies_react",
+      "ui_package_dependencies_react_dom",
+      "ui_package_dependencies_react_i18next",
+      "ui_package_dependencies_react_router",
+      "ui_package_dependencies_react_router_node"
+    ],
+    "2": [
+      "ref_eslint_compat",
+      "ref_typescript_eslint",
+      "ref_typescript_eslint_parser",
+      "ui_eslint_config",
+      "ui_eslint_config_baseeslintconfig",
+      "ui_eslint_config_eslintconfig",
+      "ui_eslint_config_jsxa11yconfig",
+      "ui_eslint_config_patchedimportplugin",
+      "ui_eslint_config_patchedreacthooksplugin",
+      "ui_eslint_config_reactconfig",
+      "ui_eslint_config_typescriptconfig",
+      "ui_eslint_config_unicornconfig",
+      "ui_package_devdependencies_eslint_compat",
+      "ui_package_devdependencies_typescript_eslint",
+      "ui_package_devdependencies_typescript_eslint_parser"
+    ],
+    "3": [
+      "ref_mui_material",
+      "ref_react",
+      "ui_src_common_i18n_detectbrowserlanguage",
+      "ui_src_common_i18n_setlanguage",
+      "ui_src_components_apptheme",
+      "ui_src_components_apptheme_apptheme",
+      "ui_src_components_apptheme_theme",
+      "ui_src_components_layout_sitelayout",
+      "ui_src_components_layout_sitelayout_sitelayout",
+      "ui_src_components_layout_sitelayout_wordmark",
+      "ui_src_root",
+      "ui_src_root_errorboundary",
+      "ui_src_root_layout",
+      "ui_src_root_root",
+      "ui_src_styles_site"
+    ],
+    "4": [
+      "ref_react_i18next",
+      "ref_react_router",
+      "ui_src_components_capabilities",
+      "ui_src_components_capabilities_capabilities",
+      "ui_src_components_pagemetadata",
+      "ui_src_components_pagemetadata_pagemetadata",
+      "ui_src_components_pagemetadata_pagemetadataprops",
+      "ui_src_components_websitepackages",
+      "ui_src_components_websitepackages_websitepackages",
+      "ui_src_pages_contact",
+      "ui_src_pages_contact_contact",
+      "ui_src_pages_home",
+      "ui_src_pages_home_home",
+      "ui_src_pages_service",
+      "ui_src_pages_service_service"
+    ],
+    "5": [
+      "ref_i18next",
+      "ref_i18next_browser_languagedetector",
+      "ui_package_dependencies_i18next",
+      "ui_package_dependencies_i18next_browser_languagedetector",
+      "ui_src_assets_locales_en_translations",
+      "ui_src_assets_locales_es_translations",
+      "ui_src_common_i18n",
+      "ui_src_common_i18n_defaultns",
+      "ui_src_common_i18n_i18noptions",
+      "ui_src_common_i18n_languagedetector",
+      "ui_src_common_i18n_resources",
+      "ui_src_i18next_d",
+      "ui_src_i18next_d_customtypeoptions",
+      "ui_src_i18next_d_i18next"
+    ],
+    "6": [
+      "ref_prettier",
+      "ref_types_react",
+      "ref_types_react_dom",
+      "ui_package",
+      "ui_package_description",
+      "ui_package_devdependencies_prettier",
+      "ui_package_devdependencies_types_react",
+      "ui_package_devdependencies_types_react_dom",
+      "ui_package_license",
+      "ui_package_name",
+      "ui_package_private",
+      "ui_package_type",
+      "ui_package_version"
+    ],
+    "7": [
+      "ref_eslint",
+      "ref_globals",
+      "ref_types_node",
+      "ref_typescript",
+      "ref_typescript_eslint_eslint_plugin",
+      "ui_package_devdependencies",
+      "ui_package_devdependencies_eslint",
+      "ui_package_devdependencies_globals",
+      "ui_package_devdependencies_types_node",
+      "ui_package_devdependencies_typescript",
+      "ui_package_devdependencies_typescript_eslint_eslint_plugin"
+    ],
+    "8": [
+      "ref_node_fs",
+      "ref_node_path",
+      "ref_react_router_dev",
+      "ref_vite",
+      "ui_package_devdependencies_react_router_dev",
+      "ui_package_devdependencies_vite",
+      "ui_react_router_config",
+      "ui_react_router_config_buildend",
+      "ui_src_routes",
+      "ui_vite_config"
+    ],
+    "9": [
+      "ui_package_scripts",
+      "ui_package_scripts_build",
+      "ui_package_scripts_dev",
+      "ui_package_scripts_format",
+      "ui_package_scripts_lint",
+      "ui_package_scripts_lint_fix",
+      "ui_package_scripts_preview",
+      "ui_package_scripts_typecheck"
+    ],
+    "10": [
+      "ui_tsconfig_node",
+      "ui_tsconfig_node_compileroptions",
+      "ui_tsconfig_node_compileroptions_allowsyntheticdefaultimports",
+      "ui_tsconfig_node_compileroptions_module",
+      "ui_tsconfig_node_compileroptions_moduleresolution",
+      "ui_tsconfig_node_compileroptions_noemit",
+      "ui_tsconfig_node_compileroptions_skiplibcheck",
+      "ui_tsconfig_node_include"
+    ],
+    "11": [
+      "ref_total_typescript_ts_reset",
+      "ui_package_devdependencies_total_typescript_ts_reset",
+      "ui_src_reset_d"
+    ],
+    "12": [
+      "ref_eslint_config_prettier",
+      "ui_package_devdependencies_eslint_config_prettier"
+    ],
+    "13": [
+      "ref_eslint_js",
+      "ui_package_devdependencies_eslint_js"
+    ],
+    "14": [
+      "ref_eslint_plugin_import",
+      "ui_package_devdependencies_eslint_plugin_import"
+    ],
+    "15": [
+      "ref_eslint_plugin_jsx_a11y",
+      "ui_package_devdependencies_eslint_plugin_jsx_a11y"
+    ],
+    "16": [
+      "ref_eslint_plugin_react",
+      "ui_package_devdependencies_eslint_plugin_react"
+    ],
+    "17": [
+      "ref_eslint_plugin_react_hooks",
+      "ui_package_devdependencies_eslint_plugin_react_hooks"
+    ],
+    "18": [
+      "ref_eslint_plugin_react_refresh",
+      "ui_package_devdependencies_eslint_plugin_react_refresh"
+    ],
+    "19": [
+      "ref_eslint_plugin_unicorn",
+      "ui_package_devdependencies_eslint_plugin_unicorn"
+    ],
+    "20": [
+      "ui_prettier_config",
+      "ui_prettier_config_prettierconfig"
+    ],
+    "21": [
+      "ui_src_styles_d",
+      "ui_src_styles_d_css"
+    ],
+    "22": [
+      "ui_src_vite_env_d",
+      "ui_src_vite_env_d_importmetaenv"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08333333333333333,
+    "1": 0.10526315789473684,
+    "2": 0.13333333333333333,
+    "3": 0.22857142857142856,
+    "4": 0.3523809523809524,
+    "5": 0.18681318681318682,
+    "6": 0.15384615384615385,
+    "7": 0.18181818181818182,
+    "8": 0.2,
+    "9": 0.25,
+    "10": 0.25,
+    "11": 0.6666666666666666,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0,
+    "21": 1.0,
+    "22": 1.0
+  },
+  "gods": [
+    {
+      "id": "ui_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 22
+    },
+    {
+      "id": "ref_react_i18next",
+      "label": "react-i18next",
+      "degree": 10
+    },
+    {
+      "id": "ref_react_router",
+      "label": "react-router",
+      "degree": 8
+    },
+    {
+      "id": "ui_package_scripts",
+      "label": "scripts",
+      "degree": 8
+    },
+    {
+      "id": "ui_src_components_pagemetadata_pagemetadata",
+      "label": "PageMetadata()",
+      "degree": 7
+    },
+    {
+      "id": "ui_tsconfig_node_compileroptions",
+      "label": "compilerOptions",
+      "degree": 6
+    },
+    {
+      "id": "ui_src_components_layout_sitelayout_sitelayout",
+      "label": "SiteLayout()",
+      "degree": 5
+    },
+    {
+      "id": "ui_src_components_capabilities_capabilities",
+      "label": "Capabilities()",
+      "degree": 5
+    },
+    {
+      "id": "ui_src_components_websitepackages_websitepackages",
+      "label": "WebsitePackages()",
+      "degree": 5
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Root()",
+      "target": "SiteLayout()",
+      "source_files": [
+        "ui/src/root.tsx",
+        "ui/src/components/layout/SiteLayout.tsx"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `Root()` unexpectedly reaches hub `SiteLayout()`"
+    },
+    {
+      "source": "Contact()",
+      "target": "PageMetadata()",
+      "source_files": [
+        "ui/src/pages/Contact.tsx",
+        "ui/src/components/PageMetadata.tsx"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `Contact()` unexpectedly reaches hub `PageMetadata()`"
+    },
+    {
+      "source": "CustomTypeOptions",
+      "target": "defaultNS",
+      "source_files": [
+        "ui/src/i18next.d.ts",
+        "ui/src/common/i18n.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "CustomTypeOptions",
+      "target": "resources",
+      "source_files": [
+        "ui/src/i18next.d.ts",
+        "ui/src/common/i18n.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "cross-file semantic connection"
+    },
+    {
+      "source": "Layout()",
+      "target": "detectBrowserLanguage()",
+      "source_files": [
+        "ui/src/root.tsx",
+        "ui/src/common/i18n.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "cross-file semantic connection"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `react-i18next` connect `Community 4` to `Community 1`, `Community 3`, `Community 5`, `Community 6`?",
+      "why": "High betweenness centrality (0.109) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08333333333333333 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `devDependencies` connect `Community 7` to `Community 2`, `Community 6`, `Community 8`, `Community 11`, `Community 12`, `Community 13`, `Community 14`, `Community 15`, `Community 16`, `Community 17`, `Community 18`, `Community 19`?",
+      "why": "High betweenness centrality (0.099) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.10526315789473684 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `scripts` connect `Community 9` to `Community 6`?",
+      "why": "High betweenness centrality (0.061) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

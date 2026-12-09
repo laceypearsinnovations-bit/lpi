@@ -3,7 +3,7 @@ import { PageMetadata } from "../components/PageMetadata";
 
 const contactEmail =
 	import.meta.env.VITE_CONTACT_EMAIL?.trim() ||
-	"laceypearsinnovations@gmail.com";
+	"admin@lpiws.com";
 
 export default function Contact(): React.JSX.Element {
 	const { t } = useTranslation();
