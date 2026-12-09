@@ -1,0 +1,172 @@
+{
+	"siteName": "LPI Web Solutions",
+	"nav": {
+		"label": "Primary navigation",
+		"skip": "Skip to content",
+		"home": "Home",
+		"service": "Services",
+		"pricing": "Pricing",
+		"about": "About",
+		"contact": "Start a project",
+		"switchLanguage": "Español"
+	},
+	"home": {
+		"title": "LPI Web Solutions | Websites & Web Development for Small Businesses",
+		"metaDescription": "LPI Web Solutions builds business websites, online stores, and custom web tools. Get help with SEO, hosting, launch, and ongoing care.",
+		"eyebrow": "Web development for growing businesses",
+		"heading": "Web problems?",
+		"accent": "We fix those.",
+		"description": "Get a website that brings in inquiries, a store that’s ready to sell, or a custom tool that takes repetitive work off your plate. We’ll handle the technical details.",
+		"cta": "Explore services",
+		"imageCaption": "Responsive website concept",
+		"imageAlt": "Concept website for an architecture studio displayed on a laptop and phone"
+	},
+	"service": {
+		"title": "Services & Website Pricing | LPI Web Solutions",
+		"metaDescription": "Compare website packages from $1,500, online stores from $3,500, and custom development. Explore SEO, hosting support, and monthly website care.",
+		"heading": "Get online. Make work easier.",
+		"description": "Whether you’re launching a business or fixing a process that takes too much time, we’ll help you decide what to build and handle the technical work through launch.",
+		"cta": "Compare packages"
+	},
+	"capabilities": {
+		"eyebrow": "What we do",
+		"heading": "Make the web work for you.",
+		"description": "Get online for the first time, improve what you already have, or build the tools your business is missing.",
+		"link": "See all capabilities",
+		"items": [
+			{
+				"title": "Business websites",
+				"description": "Give customers a clear picture of what you do and an easy way to reach you, on any device.",
+				"details": "New sites, landing pages, redesigns, service pages, product information, and contact forms."
+			},
+			{
+				"title": "Online stores",
+				"description": "Sell online with product pages, checkout, and a store you know how to manage.",
+				"details": "Product catalogs, payment setup, shipping and tax settings, order emails, and training."
+			},
+			{
+				"title": "Custom tools & automation",
+				"description": "Cut down on busywork with booking, customer portals, dashboards, and tools that talk to each other.",
+				"details": "Connect your existing software and data, automate repeat tasks, manage records and access, or turn location data into interactive maps."
+			},
+			{
+				"title": "SEO, hosting & care",
+				"description": "Help people find you in search, get your site online, and keep it running after launch.",
+				"details": "Search engine setup, domain and hosting guidance, deployment, website testing, speed improvements, and ongoing maintenance."
+			}
+		]
+	},
+	"pricing": {
+		"eyebrow": "Website packages",
+		"heading": "Clear pricing. Room to grow.",
+		"description": "Start with what your business needs today. We’ll confirm the final scope and price before work begins.",
+		"starting": "Starting at",
+		"monthly": "/ month",
+		"bestFor": "Best for",
+		"fullDetails": "See full package details",
+		"plans": [
+			{
+				"title": "Essential Website",
+				"price": "$1,500",
+				"description": "A professional site that makes your services easy to find and your business easy to contact.",
+				"features": [
+					"Up to 5 pages",
+					"Mobile-friendly design tailored to your brand",
+					"Contact form and basic SEO",
+					"Social media links and page titles and descriptions for search",
+					"Domain connection and launch assistance",
+					"Two rounds of revisions"
+				],
+				"audience": "Service businesses, consultants, contractors, and small organizations.",
+				"note": ""
+			},
+			{
+				"title": "Business & Online Store",
+				"price": "$3,500",
+				"description": "Everything in Essential, plus the tools to showcase products and start selling online.",
+				"features": [
+					"Up to 10 standard content pages",
+					"Online store with up to 20 initial products",
+					"Cart, checkout, and one supported payment provider",
+					"Product listings and individual product pages",
+					"Standard shipping and tax settings based on your requirements",
+					"Order confirmation emails and training to manage products and orders",
+					"Three rounds of revisions"
+				],
+				"audience": "Retailers and businesses launching a straightforward online store.",
+				"note": "Payment processing fees, platform subscriptions, and paid extensions are billed separately. Custom checkout and specialized integrations are quoted separately."
+			},
+			{
+				"title": "Custom Website",
+				"price": "Custom quote",
+				"description": "A project designed around how your business works and the problems you need to solve.",
+				"features": [
+					"Customer accounts and member portals",
+					"Booking, subscriptions, and recurring payments",
+					"Integrations, custom forms, and automation",
+					"Advanced product catalogs",
+					"Dashboards and reporting",
+					"AI-powered features and custom web applications"
+				],
+				"audience": "Businesses that need features beyond a standard website or online store.",
+				"note": "We’ll define the requirements with you and provide a proposal. Complex projects may start with a paid discovery phase, quoted in advance."
+			}
+		],
+		"careHeading": "Optional website care",
+		"care": [
+			{
+				"title": "Essential Care",
+				"price": "$75",
+				"description": "Routine platform updates where applicable, backup checks, and up to 30 minutes of minor content changes per month."
+			},
+			{
+				"title": "Business Care",
+				"price": "$150",
+				"description": "Everything in Essential Care plus routine store checks and up to one hour of minor content or product changes per month."
+			}
+		],
+		"careNote": "Care plans cover existing functionality. New pages, features, redesigns, and extensive troubleshooting are quoted separately. Included time does not roll over.",
+		"termsHeading": "Project details",
+		"terms": [
+			{
+				"title": "Quotes, content, and third-party costs",
+				"description": "Final pricing is confirmed after we review your requirements. You supply approved text, branding, images, and product information unless content services are included in your quote. Hosting, domain registration, paid software, and third-party fees are separate unless expressly included."
+			},
+			{
+				"title": "Payment schedule and revisions",
+				"description": "Pay 50% to begin, 25% at design approval, and 25% before launch. A revision round is one consolidated list of feedback within the agreed scope."
+			},
+			{
+				"title": "Post-launch support",
+				"description": "For 30 days after launch, we’ll fix defects in the agreed functionality. Additional work requires an approved quote before it begins."
+			}
+		]
+	},
+	"about": {
+		"eyebrow": "Meet your developer",
+		"heading": "Hi, I’m Avery Pears.",
+		"description": "I’m the independent developer behind LPI Web Solutions. I build business websites and custom tools that help people find you, buy from you, and spend less time on manual work.",
+		"experience": "My background includes developing applications that support NATO and U.S. Space Force operations. I bring that experience to planning, building, testing, and launching software for growing businesses."
+	},
+	"contact": {
+		"title": "Start a Web Project | LPI Web Solutions",
+		"metaDescription": "Tell Avery at LPI Web Solutions what you need for your business website, online store, or custom web application.",
+		"heading": "What can we help you fix?",
+		"description": "Tell me a little about your business and what you’d like to build or improve. If you have a website now, send the link so I can take a look.",
+		"emailCta": "Email Avery",
+		"emailSubject": "New project inquiry",
+		"briefHeading": "What to include",
+		"brief": [
+			"What your business does",
+			"What you want customers or your team to be able to do",
+			"Any budget or launch date you have in mind"
+		],
+		"closingHeading": "Let’s get your project moving.",
+		"closingDescription": "Tell us what you need. We’ll help you figure out the next step."
+	},
+	"errors": {
+		"notFound": "Page not found",
+		"generic": "Something went wrong",
+		"backHome": "Back to home"
+	}
+}

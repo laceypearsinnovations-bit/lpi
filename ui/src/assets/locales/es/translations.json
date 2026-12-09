@@ -1,0 +1,172 @@
+{
+	"siteName": "LPI Web Solutions",
+	"nav": {
+		"label": "Navegación principal",
+		"skip": "Saltar al contenido",
+		"home": "Inicio",
+		"service": "Servicios",
+		"pricing": "Precios",
+		"about": "Conócenos",
+		"contact": "Iniciar un proyecto",
+		"switchLanguage": "English"
+	},
+	"home": {
+		"title": "LPI Web Solutions | Desarrollo web para pequeñas empresas",
+		"metaDescription": "LPI Web Solutions crea sitios web, tiendas en línea y herramientas a medida. Ofrecemos ayuda con SEO, alojamiento, lanzamiento y mantenimiento.",
+		"eyebrow": "Desarrollo web para empresas en crecimiento",
+		"heading": "¿Problemas web?",
+		"accent": "Los resolvemos.",
+		"description": "Consigue un sitio que atraiga consultas, una tienda lista para vender o una herramienta que te ahorre tareas repetitivas. Nos ocupamos de los detalles técnicos.",
+		"cta": "Explorar servicios",
+		"imageCaption": "Concepto de sitio web adaptable",
+		"imageAlt": "Diseño conceptual de un sitio de arquitectura en una computadora portátil y un teléfono"
+	},
+	"service": {
+		"title": "Servicios y precios web | LPI Web Solutions",
+		"metaDescription": "Compara sitios web desde US$1,500, tiendas desde US$3,500 y desarrollo a medida. Conoce nuestros servicios de SEO, alojamiento y mantenimiento.",
+		"heading": "Llega a más clientes. Simplifica tu trabajo.",
+		"description": "Si estás lanzando un negocio o quieres mejorar un proceso que te quita demasiado tiempo, te ayudamos a definir qué necesitas y nos encargamos de la parte técnica hasta el lanzamiento.",
+		"cta": "Comparar paquetes"
+	},
+	"capabilities": {
+		"eyebrow": "Qué hacemos",
+		"heading": "Haz que la web trabaje para ti.",
+		"description": "Da el primer paso en internet, mejora lo que ya tienes o crea las herramientas que le faltan a tu negocio.",
+		"link": "Ver todos los servicios",
+		"items": [
+			{
+				"title": "Sitios web para empresas",
+				"description": "Muestra lo que haces y facilita que tus clientes se pongan en contacto desde cualquier dispositivo.",
+				"details": "Sitios nuevos, páginas de aterrizaje, rediseños, páginas de servicios, información de productos y formularios de contacto."
+			},
+			{
+				"title": "Tiendas en línea",
+				"description": "Vende en línea con páginas de productos, un sistema de pago y una tienda que sabrás administrar.",
+				"details": "Catálogos de productos, configuración de pagos, envíos e impuestos, correos de pedidos y capacitación."
+			},
+			{
+				"title": "Herramientas y automatización",
+				"description": "Reduce el trabajo repetitivo con reservas, portales para clientes, paneles y herramientas conectadas.",
+				"details": "Conecta tu software y tus datos, automatiza tareas, gestiona registros y permisos, o convierte datos de ubicación en mapas interactivos."
+			},
+			{
+				"title": "SEO, alojamiento y cuidado",
+				"description": "Facilita que te encuentren en los buscadores, publica tu sitio y mantenlo en funcionamiento.",
+				"details": "Configuración para buscadores, asesoría de dominio y alojamiento, publicación, pruebas, mejoras de velocidad y mantenimiento."
+			}
+		]
+	},
+	"pricing": {
+		"eyebrow": "Paquetes web",
+		"heading": "Precios claros. Espacio para crecer.",
+		"description": "Empieza con lo que tu negocio necesita hoy. Confirmaremos el alcance y el precio antes de comenzar.",
+		"starting": "Desde",
+		"monthly": "/ mes",
+		"bestFor": "Ideal para",
+		"fullDetails": "Ver los detalles de cada paquete",
+		"plans": [
+			{
+				"title": "Sitio Esencial",
+				"price": "US$1,500",
+				"description": "Un sitio profesional para que tus clientes encuentren tus servicios y puedan contactarte fácilmente.",
+				"features": [
+					"Hasta 5 páginas",
+					"Diseño adaptado a tu marca y a dispositivos móviles",
+					"Formulario de contacto y SEO básico",
+					"Enlaces a redes sociales, títulos y descripciones para buscadores",
+					"Conexión del dominio y ayuda con el lanzamiento",
+					"Dos rondas de revisiones"
+				],
+				"audience": "Empresas de servicios, consultores, contratistas y organizaciones pequeñas.",
+				"note": ""
+			},
+			{
+				"title": "Negocio y Tienda en Línea",
+				"price": "US$3,500",
+				"description": "Todo lo del paquete Esencial, más las herramientas para mostrar productos y empezar a vender en línea.",
+				"features": [
+					"Hasta 10 páginas de contenido estándar",
+					"Tienda con hasta 20 productos iniciales",
+					"Carrito, pago y conexión con un proveedor de pagos compatible",
+					"Listado y páginas individuales de productos",
+					"Configuración estándar de envíos e impuestos según tus requisitos",
+					"Correos de confirmación y capacitación para administrar productos y pedidos",
+					"Tres rondas de revisiones"
+				],
+				"audience": "Comercios y negocios que desean lanzar una tienda sencilla.",
+				"note": "Las comisiones de pago, suscripciones y extensiones de pago se cobran por separado. Los procesos de pago personalizados y las integraciones especializadas requieren una cotización aparte."
+			},
+			{
+				"title": "Sitio Web a Medida",
+				"price": "Cotización a medida",
+				"description": "Un proyecto diseñado para la forma en que trabaja tu empresa y los problemas que quieres resolver.",
+				"features": [
+					"Cuentas de clientes y portales para miembros",
+					"Reservas, suscripciones y pagos recurrentes",
+					"Integraciones, formularios personalizados y automatización",
+					"Catálogos avanzados",
+					"Paneles e informes",
+					"Funciones con inteligencia artificial y aplicaciones web a medida"
+				],
+				"audience": "Empresas que necesitan funciones más allá de un sitio web o una tienda estándar.",
+				"note": "Definiremos los requisitos contigo y prepararemos una propuesta. Los proyectos complejos pueden empezar con una fase de análisis pagada que se cotiza por adelantado."
+			}
+		],
+		"careHeading": "Mantenimiento web opcional",
+		"care": [
+			{
+				"title": "Mantenimiento Esencial",
+				"price": "US$75",
+				"description": "Actualizaciones rutinarias de la plataforma cuando corresponda, revisión de copias de seguridad y hasta 30 minutos de cambios menores de contenido al mes."
+			},
+			{
+				"title": "Mantenimiento Comercial",
+				"price": "US$150",
+				"description": "Todo lo del plan Esencial, más revisiones de la tienda y hasta una hora de cambios menores de contenido o productos al mes."
+			}
+		],
+		"careNote": "Los planes cubren las funciones existentes. Las páginas nuevas, funciones, rediseños y reparaciones extensas se cotizan por separado. El tiempo incluido no se acumula.",
+		"termsHeading": "Detalles del proyecto",
+		"terms": [
+			{
+				"title": "Cotizaciones, contenido y costos externos",
+				"description": "Confirmamos el precio final después de revisar tus requisitos. Tú aportas los textos, la marca, las imágenes y la información aprobada de los productos, salvo que la cotización incluya servicios de contenido. El alojamiento, el dominio, el software y los cargos de terceros se pagan aparte salvo que se incluyan expresamente."
+			},
+			{
+				"title": "Calendario de pagos y revisiones",
+				"description": "Paga el 50 % para comenzar, el 25 % al aprobar el diseño y el 25 % antes del lanzamiento. Una ronda de revisión incluye una lista consolidada de comentarios dentro del alcance acordado."
+			},
+			{
+				"title": "Soporte después del lanzamiento",
+				"description": "Durante los 30 días posteriores al lanzamiento, corregiremos defectos en las funciones acordadas. Cualquier trabajo adicional requiere una cotización aprobada antes de comenzar."
+			}
+		]
+	},
+	"about": {
+		"eyebrow": "Conoce a tu desarrollador",
+		"heading": "Hola, soy Avery Pears.",
+		"description": "Soy el desarrollador independiente detrás de LPI Web Solutions. Creo sitios y herramientas a medida para que tus clientes puedan encontrarte y comprarte, y para que tu equipo dedique menos tiempo a tareas manuales.",
+		"experience": "He desarrollado aplicaciones que apoyan las operaciones de la OTAN y de la Fuerza Espacial de Estados Unidos. Aplico esa experiencia al planificar, crear, probar y lanzar software para empresas en crecimiento."
+	},
+	"contact": {
+		"title": "Inicia un proyecto web | LPI Web Solutions",
+		"metaDescription": "Cuéntale a Avery de LPI Web Solutions qué necesitas para tu sitio empresarial, tienda en línea o aplicación web a medida.",
+		"heading": "¿En qué podemos ayudarte?",
+		"description": "Cuéntame un poco sobre tu negocio y lo que quieres crear o mejorar. Si ya tienes un sitio web, envíame el enlace para que pueda revisarlo.",
+		"emailCta": "Escribir a Avery",
+		"emailSubject": "Consulta sobre un proyecto",
+		"briefHeading": "Qué puedes incluir",
+		"brief": [
+			"A qué se dedica tu empresa",
+			"Qué te gustaría que pudieran hacer tus clientes o tu equipo",
+			"El presupuesto o la fecha de lanzamiento que tienes en mente"
+		],
+		"closingHeading": "Pongamos tu proyecto en marcha.",
+		"closingDescription": "Cuéntanos qué necesitas. Te ayudaremos a dar el siguiente paso."
+	},
+	"errors": {
+		"notFound": "Página no encontrada",
+		"generic": "Algo salió mal",
+		"backHome": "Volver al inicio"
+	}
+}
