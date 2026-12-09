@@ -8,7 +8,6 @@ Run the commands from the repository root with Node.js 24 LTS.
 
 ```sh
 npm ci
-npm ci --prefix ui
 npm run dev
 ```
 
@@ -31,13 +30,13 @@ The production build lives in `ui/dist/client`. Use `npm run preview` for Vite's
 
 ## Cloudflare Workers Builds
 
-In **Workers & Pages → your Worker → Settings → Build**, verify the existing GitHub connection and branch mapping. Keep `main` for production, `dev` for development preview, and `staging` for preproduction preview. Match the connected Worker name to `name` in [wrangler.jsonc](wrangler.jsonc). The repository config uses `lpi-web-solutions`.
+In **Workers & Pages → your Worker → Settings → Build**, verify the existing GitHub connection and branch mapping. Keep `main` for production, `dev` for development preview, and `staging` for preproduction preview. Match the connected Worker name to `name` in [wrangler.jsonc](wrangler.jsonc). The repository config uses `lpi`.
 
 | Setting | Value |
 | --- | --- |
 | Root directory | Repository root (`/`) |
-| Build command | `npm ci --prefix ui && npm run build` |
-| Production deploy command | `npm run deploy` |
+| Build command | `npm run build` |
+| Production deploy command | `npx wrangler deploy` |
 | Preview command for Worker Previews | `npx wrangler preview` |
 
-Workers Builds installs the root dependencies before the build command installs the UI dependencies. If the Worker uses legacy previews, keep its existing preview command. Set any `VITE_CONTACT_EMAIL` override under **Build variables and secrets** so Vite can read it at build time. See the [Cloudflare build settings](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [prerendering and SEO guide](docs/static-prerendering-seo.md).
+Workers Builds runs `npm ci` at the repository root. The root install also installs the UI dependencies from `ui/package-lock.json`. If the Worker uses legacy previews, keep its existing preview command. Set any `VITE_CONTACT_EMAIL` override under **Build variables and secrets** so Vite can read it at build time. See the [Cloudflare build settings](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [prerendering and SEO guide](docs/static-prerendering-seo.md).

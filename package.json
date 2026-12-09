@@ -2,6 +2,7 @@
   "name": "lpi-web-solutions",
   "private": true,
   "scripts": {
+    "postinstall": "npm ci --prefix ui --include=dev",
     "dev": "npm --prefix ui run dev",
     "build": "npm --prefix ui run build",
     "lint": "npm --prefix ui run lint",
@@ -12,6 +13,6 @@
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
-    "wrangler": "4.166.0"
+    "wrangler": "4.172.1"
   }
 }
