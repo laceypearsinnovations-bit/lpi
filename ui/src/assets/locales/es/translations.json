@@ -144,8 +144,9 @@
 	"about": {
 		"eyebrow": "Quiénes somos",
 		"heading": "Sobre",
-		"description": "Somos desarrolladores con trayectoria en el mundo empresarial y experiencia creando software para uso civil y militar.",
-		"experience": "Ayudamos a empresas emergentes a tener presencia en internet y crecer. Desde crear tu sitio hasta gestionar el alojamiento y automatizar tareas rutinarias, nos encargamos de la parte técnica para que puedas dedicarte a tus clientes y a lo que mejor sabes hacer."
+		"description": "Nuestro equipo combina experiencia empresarial con una trayectoria en el desarrollo de software para uso civil y militar.",
+		"experience": "Ayudamos a empresas en crecimiento a lanzar y mantener sus sitios web.",
+		"services": "Creamos tu sitio, automatizamos tareas rutinarias y hacemos mucho más para que puedas dedicar más tiempo a tus clientes."
 	},
 	"contact": {
 		"title": "Inicia un proyecto web | LPI Web Solutions",

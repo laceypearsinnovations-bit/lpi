@@ -64,6 +64,7 @@ export default function Home(): React.JSX.Element {
 					<div>
 						<p>{t("about.description")}</p>
 						<p>{t("about.experience")}</p>
+						<p>{t("about.services")}</p>
 					</div>
 				</div>
 			</section>
